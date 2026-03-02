@@ -1,0 +1,10 @@
+{
+  "happy": {
+    "login": "qamid@qamid.ru",
+    "password": "qamid"
+  },
+  "sad": {
+    "login": "qamid@qamid.ru",
+    "password": "wrongpassword"
+  }
+}

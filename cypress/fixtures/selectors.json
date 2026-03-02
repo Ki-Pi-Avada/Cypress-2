@@ -1,0 +1,18 @@
+{
+  "main": {
+    "days": ".page-nav__day",
+    "movie": ".movie",
+    "session": ".movie-seances__time"
+  },
+  "login": {
+    "loginInput": "input[type='email']",
+    "passwordInput": "input[type='password']",
+    "submit": ".login__button",
+    "error": ".login__error"
+  },
+  "booking": {
+    "seatAvailable": ".buying-scheme__chair_standart:not(.buying-scheme__chair_taken)",
+    "submit": ".acceptin-button",
+    "confirmation": ".ticket__check-title"
+  }
+}
